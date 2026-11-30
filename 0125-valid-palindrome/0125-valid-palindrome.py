@@ -6,5 +6,12 @@ class Solution:
                 cleaned+=letter
         cleaned=cleaned.lower()
 
-        return cleaned==cleaned[::-1]
+        reversed_string=""
+        l,r=0,len(cleaned)-1
+        while l<=r:
+            if cleaned[l]!=cleaned[r]:
+                return False
+            l=l+1
+            r=r-1
+        return True
     
