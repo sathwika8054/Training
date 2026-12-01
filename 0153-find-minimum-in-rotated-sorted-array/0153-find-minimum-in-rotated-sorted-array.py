@@ -5,7 +5,7 @@ class Solution:
         while left<right:
             mid=(left+right)//2
             if nums[mid]>nums[right]:
-                left+=1
+                left=mid+1
             else:
-                right-=1
+                right=mid
         return nums[left]
