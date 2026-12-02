@@ -60,4 +60,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/sathwika8054/Training/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/sathwika8054/Training/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/sathwika8054/Training/tree/master/0620-not-boring-movies) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/sathwika8054/Training/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/sathwika8054/Training/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
