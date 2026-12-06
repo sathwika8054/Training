@@ -11,5 +11,5 @@ class Solution:
             nxt=curr.next
             curr.next=prev
             prev=curr
-            curr=nxt
+            curr = nxt
         return prev
