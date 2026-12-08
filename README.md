@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/sathwika8054/Training/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sathwika8054/Training/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sathwika8054/Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0215-kth-largest-element-in-an-array](https://github.com/sathwika8054/Training/tree/master/0215-kth-largest-element-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/sathwika8054/Training/tree/master/0435-non-overlapping-intervals) |
 | [0704-binary-search](https://github.com/sathwika8054/Training/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/sathwika8054/Training/tree/master/0875-koko-eating-bananas) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sathwika8054/Training/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/sathwika8054/Training/tree/master/0056-merge-intervals) |
+| [0215-kth-largest-element-in-an-array](https://github.com/sathwika8054/Training/tree/master/0215-kth-largest-element-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/sathwika8054/Training/tree/master/0435-non-overlapping-intervals) |
 ## Greedy
 |  |
@@ -103,4 +105,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sathwika8054/Training/tree/master/0020-valid-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/sathwika8054/Training/tree/master/0215-kth-largest-element-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/sathwika8054/Training/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/sathwika8054/Training/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
