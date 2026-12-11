@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/sathwika8054/Training/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/sathwika8054/Training/tree/master/0620-not-boring-movies) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sathwika8054/Training/tree/master/1757-recyclable-and-low-fat-products) |
+| [1873-calculate-special-bonus](https://github.com/sathwika8054/Training/tree/master/1873-calculate-special-bonus) |
 ## Linked List
 |  |
 | ------- |
