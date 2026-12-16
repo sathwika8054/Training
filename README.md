@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/sathwika8054/Training/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sathwika8054/Training/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/sathwika8054/Training/tree/master/1873-calculate-special-bonus) |
+| [1907-count-salary-categories](https://github.com/sathwika8054/Training/tree/master/1907-count-salary-categories) |
 ## Linked List
 |  |
 | ------- |
