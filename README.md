@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/sathwika8054/Training/tree/master/0134-gas-station) |
 | [0435-non-overlapping-intervals](https://github.com/sathwika8054/Training/tree/master/0435-non-overlapping-intervals) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sathwika8054/Training/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/sathwika8054/Training/tree/master/2600-k-items-with-the-maximum-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -178,4 +179,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/sathwika8054/Training/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sathwika8054/Training/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/sathwika8054/Training/tree/master/0226-invert-binary-tree) |
+## Math
+|  |
+| ------- |
+| [2600-k-items-with-the-maximum-sum](https://github.com/sathwika8054/Training/tree/master/2600-k-items-with-the-maximum-sum) |
 <!---LeetCode Topics End-->
